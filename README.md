@@ -18,12 +18,12 @@ Build a strong foundation in programming, data handling, and MATLAB/Simulink wor
 
 | Topic | Level |
 |---|---|
-| Python basics (variables, data types, I/O) | [Beginner / Comfortable / Intermediate] |
-| Conditionals and loops | [Beginner / Comfortable / Intermediate] |
-| Data literacy and CSV handling | [Beginner / Comfortable / Intermediate] |
-| MATLAB fundamentals | [Beginner / Comfortable / Intermediate] |
-| Simulink basics | [Beginner / Comfortable / Intermediate] |
-| Git and GitHub basics | [Beginner / Comfortable / Intermediate] |
+| Python basics (variables, data types, I/O) | Beginner |
+| Conditionals and loops | Comfortable  |
+| Data literacy and CSV handling | Beginner |
+| MATLAB fundamentals | Beginner |
+| Simulink basics | Beginner |
+| Git and GitHub basics | Comfortable |
 
 ## Week 1 baseline record
 - **Tools installed / verified:** `[e.g., Python, Jupyter Notebook, Git, VS Code, MATLAB/Simulink — keep only what you installed]`
