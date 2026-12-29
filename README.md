@@ -26,8 +26,8 @@ Build a strong foundation in programming, data handling, and MATLAB/Simulink wor
 | Git and GitHub basics | Comfortable |
 
 ## Week 1 baseline record
-- **Tools installed / verified:** `[e.g., Python, Jupyter Notebook, Git, VS Code, MATLAB/Simulink — keep only what you installed]`
-- **Baseline assessment result:** `[Insert actual score / completion status]`
+- **Tools installed / verified:** Python 3, Git, GCC, VS Code
+- **Baseline assessment result:** Week 1 Goal achieved.
 - **Repository setup date:** 29-12-2026
 
 ## Plan (Next steps – Week 2)
