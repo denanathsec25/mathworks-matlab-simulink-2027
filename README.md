@@ -14,7 +14,6 @@ MATLAB and Simulink Student Competitions is a technical challenge organized by M
 Build a strong foundation in programming, data handling, and MATLAB/Simulink workflows, and document weekly progress cleanly on GitHub.
 
 ## Current skill level
-> *Update each row to reflect your actual honest level before pushing to GitHub.*
 
 | Topic | Level |
 |---|---|
